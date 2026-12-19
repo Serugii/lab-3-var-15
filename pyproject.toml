@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ode-lab3"
+version = "1.0.0"
+description = "ЛР №3: чисельні методи для задачі Коші (Ейлер, Хойн, РК4)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "scipy>=1.10"]
+
+[tool.setuptools]
+packages = ["odelab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
